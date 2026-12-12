@@ -2,7 +2,6 @@
 
 > 一棵可以亲手布置、保存并分享的 3D 互动圣诞树。这里藏着丰富的交互功能与惊喜彩蛋。把照片、音乐和祝福装进星光，留给想念的人。
 
-Three.js r160 · WebGL2 · 无需构建 · MIT License
 
 <p align="center">
   <img src="assets/overview.gif" width="720" alt="灵犀星愿圣诞树全景动态演示">
